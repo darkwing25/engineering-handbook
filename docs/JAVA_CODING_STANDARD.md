@@ -80,6 +80,14 @@ The banners are mandatory even though comments are removed from compiled bytecod
 
 ## Javadoc
 
+Put the opening `/**` and closing `*/` on their own lines. Begin the description on the next line, after ` *`. Use this block form even for one-sentence Javadocs, in production and test code.
+
+```java
+/**
+ * Validates the logging configuration.
+ */
+```
+
 Public types and public methods require Javadoc. Document purpose, parameters, non-void return values, checked exceptions, and important threading or ownership assumptions. Keep tag descriptions on one line when practical.
 
 Package-private test seams require a comment or Javadoc when their testing purpose and production role are not self-evident.
